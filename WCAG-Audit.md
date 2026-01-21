@@ -23,6 +23,7 @@ Handmatige tests:
 
 <img width="643" height="271" alt="image" src="https://github.com/user-attachments/assets/b8d83591-cc16-485e-90dc-dd020aa3c767" />
 
+
 * Interactive controls are keyboard focusable
 
 Alle knoppen en invoervelden zijn bereikbaar met het toetsenbord. Je kunt met Tab door de pagina navigeren. Dit is belangrijk voor mensen die geen muis gebruiken.
