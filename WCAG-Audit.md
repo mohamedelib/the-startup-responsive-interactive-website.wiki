@@ -57,6 +57,12 @@ De pagina gebruikt header nav main en footer. Screenreaders kunnen hierdoor snel
 Aangepaste knoppen en schakelaars hebben duidelijke labels. Elk input element is gekoppeld aan een label. Screenreaders kunnen hierdoor correct uitleggen wat het element doet.
 
 
+Resultaat tabben door navigatie
+
+https://github.com/user-attachments/assets/4522bdef-98e9-4526-bc97-886fe910074c
+
+
+
 ## Color contrast test
 Voor deze website ga ik een color contrast test uitvoeren. Ik controleer het contrast tussen tekst en achtergrond. Dit doe ik voor gewone tekst knoppen links en andere interactieve elementen. Het doel is om te zorgen dat alles goed leesbaar blijft voor iedereen. De resultaten gebruik ik om kleuren aan te passen waar nodig volgens de toegankelijkheidsrichtlijnen.
 
