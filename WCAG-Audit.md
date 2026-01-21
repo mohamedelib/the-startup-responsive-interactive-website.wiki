@@ -82,6 +82,7 @@ Guest button
 
 <img width="172" height="49" alt="image" src="https://github.com/user-attachments/assets/7b680b7b-9152-4bd3-9b04-c618f3528795" />
 
+
 <img width="569" height="428" alt="image" src="https://github.com/user-attachments/assets/950f6004-77a1-4bb3-8237-4baca6305ae8" />
 
 De guest button haalt net niet de AAA normal. Dus deze heeft ook ruimte voor verbetering.
